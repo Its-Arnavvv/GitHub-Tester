@@ -7,3 +7,4 @@ I learned:
 2. How to create a branch.
 3. How to switch branches.
 4. How to merge branches.
+5. for branch 2
